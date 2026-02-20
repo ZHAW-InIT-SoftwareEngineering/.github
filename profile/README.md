@@ -44,8 +44,6 @@ Our research develops techniques for collecting requirements from different sour
 
   <br>
 
-### Software Quality and Sustainability
-
 In software quality and sustainability, our research develops comprehensive criteria and measurement tools to evaluate the sustainability of development processes, paradigms, and software products. We advance education and applied research in software quality standards and testing, the development life cycle, DevOps, software architectures, and software economics, promoting high-quality and sustainable software systems. Our main goals are:
 
 <strong>🌱 Measure Software Impact and Sustainability</strong>
