@@ -1,0 +1,33 @@
+<svg width="720" height="260" viewBox="0 0 720 260" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Featured project">
+
+  <!-- EDIT THESE VALUES -->
+  <defs>
+    <style>
+      .card-bg { fill: #0061e8; }          /* main color */
+      .overlay { fill: rgba(255,255,255,0.35); }
+      .title   { font: 500 64px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: #000; }
+      .subtitle{ font: 400 26px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: #000; }
+      .label   { font: 500 20px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: rgba(0,0,0,0.85); }
+    </style>
+
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="720" height="260" rx="20" ry="20"></rect>
+    </clipPath>
+  </defs>
+
+  <!-- Everything inside here will respect rounded corners -->
+  <g clip-path="url(#cardClip)">
+    <!-- Card background -->
+    <rect x="0" y="0" width="720" height="260" rx="20" class="card-bg"></rect>
+
+    <!-- Soft curved overlay -->
+    <path d="M0 0 C 420 0 520 160 520 260 L 0 260 Z" class="overlay"></path>
+
+    <!-- Top-right label -->
+    <text x="690" y="36" text-anchor="end" class="label">Sustainable Software Engineering</text>
+
+    <!-- Main text -->
+    <text x="42" y="178" class="title">GitGauge</text>
+    <text x="46" y="214" class="subtitle">Software Repository Mining</text>
+  </g>
+</svg>
