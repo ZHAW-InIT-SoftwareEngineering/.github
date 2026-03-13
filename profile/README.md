@@ -2,7 +2,7 @@
     <img width="120px" src="assets/zhaw.png">
 </p>
 
-# Welcome to GitHub of the Software Engineering Group👋
+# Welcome to the GitHub of the Software Engineering Group
 Welcome to the GitHub space of the [Software Engineering group at the ZHAW Institute of Computer Science (InIT)](https://www.zhaw.ch/en/engineering/institutes-centres/init/software-engineering). We are a research and teaching group focused on practical software engineering methods and tools that support quality, efficiency, and innovation in software development.
 
 Here you’ll find selected code from projects, prototypes, and examples developed in teaching and applied research, shared to support transparency, reuse, and collaboration.
@@ -65,7 +65,7 @@ We investigate how robust software architectures can guide and enhance every pha
 </details>
 
 ### Example Projects 
-<p align="center">
+<p align="left" style="width: 820">
     <a href="https://github.com/ZHAW-InIT-SoftwareEngineering"><img align="center" src="assets/GitGauge.svg" width="260" style="margin-bottom: 2px;"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ZHAW-InIT-SoftwareEngineering"><img align="center" src="assets/StoryScreen.svg" width="260" style="margin-bottom: 2px;"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     <a href="https://github.com/ZHAW-InIT-SoftwareEngineering"><img align="center" src="assets/iStarDust.svg" width="260" style="margin-bottom: 2px;"></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -79,4 +79,4 @@ We welcome contributions, feedback, and collaboration ideas related to our softw
 If you would like to get in touch, please contact us at [softwareengineering.init@zhaw.ch](mailto:softwareengineering.init@zhaw.ch).
 
 For contributions, please refer to our collaboration guidelines, which outline how to propose changes, report issues, and work with us on shared projects:
-👉 See the collaboration guide [CONTRIBUTING.md](CONTRIBUTING.md)
+👉 See the [collaboration guide](https://opensource.guide/)

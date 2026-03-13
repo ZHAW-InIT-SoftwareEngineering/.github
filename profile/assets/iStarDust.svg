@@ -3,16 +3,21 @@
   <!-- EDIT THESE VALUES -->
   <defs>
     <style>
-      .card-bg { fill: #0061e8; }          /* main color */
-      .overlay { fill: rgba(255,255,255,0.35); }
-      .title   { font: 500 64px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: #000; }
-      .subtitle{ font: 400 26px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: #000; }
-      .label   { font: 500 20px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: rgba(0,0,0,0.85); }
+      .card-bg { fill: #0064A6; }          /* main color */
+      .overlay { fill: rgba(0, 1, 77, 0.87); }
+      .title   { font: 500 64px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: #fff; }
+      .subtitle{ font: 400 26px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: #fff; }
+      .label   { font: 500 20px system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; fill: rgba(255, 255, 255, 0.85); }
     </style>
 
     <clipPath id="cardClip">
       <rect x="0" y="0" width="720" height="260" rx="20" ry="20"></rect>
     </clipPath>
+
+    <linearGradient id="shapeGradient" x1="40" y1="20" x2="260" y2="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5CB8F6" stop-opacity="0.35"></stop>
+      <stop offset="100%" stop-color="#BFE6FF" stop-opacity="0.12"></stop>
+    </linearGradient>
   </defs>
 
   <!-- Everything inside here will respect rounded corners -->
@@ -21,13 +26,23 @@
     <rect x="0" y="0" width="720" height="260" rx="20" class="card-bg"></rect>
 
     <!-- Soft curved overlay -->
-    <path d="M0 0 C 420 0 520 160 520 260 L 0 260 Z" class="overlay"></path>
+    <!--path d="M0 0 C 420 0 520 160 520 260 L 0 260 Z" class="overlay"></path-->
+      
+    <!-- Decorative shapes -->
+    <!--path d="M210 12C265 26 298 62 304 111V149H172C176 110 172 74 210 12Z" fill="url(#shapeGradient)"></path-->
+    <circle cx="88" cy="200" r="300" fill="#FFFFFF" fill-opacity="0.08"></circle>
+    <path
+      d="M16 105C52 85 92 81 126 94C160 107 190 133 225 149H16V105Z"
+      fill="#FFFFFF"
+      fill-opacity="0.08"
+      transform="translate(-80,-270) scale(4)"
+    />
 
     <!-- Top-right label -->
-    <text x="690" y="36" text-anchor="end" class="label">Requirements Engineering</text>
+    <text x="690" y="36" text-anchor="end" class="label">Project Thesis</text>
 
     <!-- Main text -->
     <text x="42" y="178" class="title">iStarDust</text>
-    <text x="46" y="214" class="subtitle">User Stories</text>
+    <text x="46" y="214" class="subtitle">Requirements Engineering</text>
   </g>
 </svg>
